@@ -1,0 +1,5 @@
+/Users/konradradelski/STM projekt/DDS_nowy/Src/stm32f3xx_hal_msp.c:62:6:HAL_MspInit	1
+/Users/konradradelski/STM projekt/DDS_nowy/Src/stm32f3xx_hal_msp.c:85:6:HAL_I2C_MspInit	2
+/Users/konradradelski/STM projekt/DDS_nowy/Src/stm32f3xx_hal_msp.c:122:6:HAL_I2C_MspDeInit	2
+/Users/konradradelski/STM projekt/DDS_nowy/Src/stm32f3xx_hal_msp.c:153:6:HAL_TIM_Encoder_MspInit	2
+/Users/konradradelski/STM projekt/DDS_nowy/Src/stm32f3xx_hal_msp.c:190:6:HAL_TIM_Encoder_MspDeInit	2
